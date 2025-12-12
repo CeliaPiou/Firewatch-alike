@@ -1,0 +1,89 @@
+#artback {
+  background-image: url(./assets/background.png);
+}
+
+#layer1 {
+  background-image: url(./assets/jungle2.png);
+}
+
+#layer2 {
+  background-image: url(./assets/jungle3.png);
+}
+
+#layer3 {
+  background-image: url(./assets/jungle4.png);
+}
+
+#layer4 {
+  background-image: url(./assets/jungle5.png);
+  top: -150px;
+}
+
+.animation, .animation_layer {
+  height: 1000px;
+}
+
+.img-parallax-center {
+  /* position: relative; */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.centered-layer {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-left, .img-right {
+  width: 250px;
+  height: auto;
+  /* position: absolute; */
+}
+
+.img-left {
+  transform: translateX(-180px);
+}
+
+.img-right {
+  transform: translateX(180px);
+}
+
+.animation {
+  display: block;
+  position: relative;
+  z-index: 10;
+}
+
+.animation_layer {
+  background-position: bottom center;
+  background-size: auto 1000px;
+  background-repeat:  repeat-x;
+  width: 100%;
+  position: absolute;
+}
+
+.animation_layer.parallax {
+  position: fixed;
+}
+
+#text_block {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  /* background-color: red; */
+  background-color: rgb(31, 7, 7);
+  color: white;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+
+  p {
+    width: 80%;
+    margin: auto;
+
+  }
+}
